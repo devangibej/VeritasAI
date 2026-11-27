@@ -1,0 +1,146 @@
+# ==============================================================================
+# VeritasAI - Root .gitignore
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Environment Variables, Secrets & Credentials
+# ------------------------------------------------------------------------------
+# Prevent accidental exposure of sensitive API keys, DB passwords, and tokens
+.env
+.env*.local
+.env.production
+.env.staging
+*.env
+!.env.example
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+
+# ------------------------------------------------------------------------------
+# 2. Python & Backend
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# ------------------------------------------------------------------------------
+# 3. Frontend, Node & Build Artifacts
+# ------------------------------------------------------------------------------
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+frontend/dist-ssr/
+*.local
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------------------------------------------------------
+# 4. User Uploads & Runtime Generated Forensics
+# ------------------------------------------------------------------------------
+# Preserve directory tree via .gitkeep while ignoring large binary user uploads
+uploads/media/*
+!uploads/media/.gitkeep
+
+uploads/frames/*
+!uploads/frames/.gitkeep
+
+uploads/forensics/*
+!uploads/forensics/.gitkeep
+
+# Ignore ad-hoc runtime generated PDF dossiers, but preserve project report & demos
+reports/*.pdf
+!reports/VeritasAI_Project_Report.pdf
+!reports/VER-DEMO-901B.pdf
+!reports/VER-DEMO-412C.pdf
+!reports/VER-TXT-642B6314.pdf
+!reports/.gitkeep
+
+# ------------------------------------------------------------------------------
+# 5. IDEs, Editors & OS System Files
+# ------------------------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+*.bak
+
+# Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Python virtual environments
+venv/
+.venv/

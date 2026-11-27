@@ -1,0 +1,390 @@
+{
+  "users": [
+    {
+      "_id": "usr_2de9bcf3a2e7",
+      "full_name": "Demo Analyst",
+      "email": "analyst@veritas.ai",
+      "password_hash": "$2b$12$aglZCE9wClkRnczmknBKNuHVO5lW/Ar4mnEBdXt9fXYSiI08OEna6",
+      "organization": "Independent Researcher",
+      "role": "Forensic Analyst",
+      "created_at": "2026-11-17 06:39:30 UTC"
+    }
+  ],
+  "verifications": [
+    {
+      "verification_id": "VER-DEMO-901B",
+      "user_id": "guest",
+      "submission_type": "text",
+      "title": "Claim: WHO announced that COVID-19 vaccines contain metallic nanobots",
+      "original_content": "Breaking: A leaked confidential document proves the WHO and pharmaceutical leaders introduced synthetic metallic tracking microchips inside vaccines to alter human DNA.",
+      "source_url": "https://social-network-sample.org/post/99120",
+      "status": "Contradicted",
+      "confidence_score": 96.0,
+      "sentiment": "Negative / Alarmist",
+      "objectivity_score": 12.0,
+      "sensationalism_index": 88.5,
+      "sensationalism_category": "Highly Sensationalized / Hyperbolic",
+      "detected_triggers": [
+        "leaked",
+        "confidential",
+        "microchips",
+        "breaking"
+      ],
+      "extracted_claims": [
+        {
+          "id": "claim-1",
+          "text": "WHO and pharmaceutical leaders introduced synthetic metallic tracking microchips inside vaccines.",
+          "status": "Contradicted",
+          "confidence": 96.0,
+          "subject": "WHO and pharmaceutical leaders",
+          "predicate": "introduced synthetic metallic microchips",
+          "reasoning": "Directly refuted by vaccine chemical analyses and global health regulator inspections."
+        }
+      ],
+      "manipulation_indicators": [],
+      "supporting_evidence": [],
+      "contradicting_evidence": [
+        {
+          "id": "ev-c1",
+          "title": "Reuters Fact Check: COVID-19 vaccines do not contain microchips",
+          "source_name": "Reuters Fact Check",
+          "source_url": "https://www.reuters.com/article/factcheck-coronavirus-vaccine-microchips-idUSL1N2M10IE",
+          "publication_date": "2021-05-18",
+          "snippet": "Chemical characterization of vaccine vials via cryogenic transmission electron microscopy confirms absence of microelectronics or metallic circuitry.",
+          "classification": "Contradicting",
+          "credibility_score": 96.0,
+          "fact_check_badge": "Fact Check Organization"
+        }
+      ],
+      "decision_explanation": "The claims are contradicted by peer-reviewed chemical analyses, independent regulatory oversight, and published spectroscopic audits.",
+      "limitations": [
+        "Language model evaluation of sensationalism reflects rhetorical framing, not intent.",
+        "Sourced from international regulatory registries."
+      ],
+      "created_at": "2026-11-16 14:20:10 UTC",
+      "pdf_url": "/reports/VER-DEMO-901B.pdf",
+      "_id": "verifications_1_1794877745.288293"
+    },
+    {
+      "verification_id": "VER-DEMO-412C",
+      "user_id": "guest",
+      "submission_type": "image",
+      "title": "Satellite Photography: Arctic Ice Shelf Calving Event",
+      "original_content": "High-altitude multi-spectral imaging captured of the Thwaites glacier boundary.",
+      "status": "Supported",
+      "confidence_score": 91.5,
+      "overall_assessment": "Authentic Imagery with Preserved Error Level Consistency",
+      "decision_explanation": "Error Level Analysis shows uniform DCT quantization error across all glacier crevasses. EXIF telemetry aligns with European Space Agency Sentinel constellation records.",
+      "file_metadata": {
+        "format": "JPEG",
+        "dimensions": "1920 x 1080",
+        "color_mode": "RGB",
+        "file_size_kb": 1420.5
+      },
+      "exif_analysis": {
+        "has_exif": true,
+        "camera_make": "Copernicus Optical Sensor",
+        "camera_model": "Sentinel-2 MSI",
+        "is_software_edited": false,
+        "flags": []
+      },
+      "ela_analysis": {
+        "anomaly_detected": false,
+        "suspicion_level": "Low",
+        "interpretation": "Uniform error level distribution across all ice gradients."
+      },
+      "manipulation_indicators": [],
+      "limitations": [
+        "Sensor atmospheric calibration may induce slight spectral normalization deltas."
+      ],
+      "created_at": "2026-11-17 08:15:30 UTC",
+      "pdf_url": "/reports/VER-DEMO-412C.pdf",
+      "_id": "verifications_2_1794877745.297088"
+    },
+    {
+      "verification_id": "VER-TXT-642B6314",
+      "user_id": "usr_2de9bcf3a2e7",
+      "submission_type": "text",
+      "title": "Drinking coffee every day prevents all forms of cancer permanently....",
+      "original_content": "Drinking coffee every day prevents all forms of cancer permanently.",
+      "source_url": null,
+      "status": "Contradicted",
+      "confidence_score": 92.14999999999999,
+      "sentiment": "Neutral / Analytical",
+      "objectivity_score": 90.0,
+      "sensationalism_index": 0.0,
+      "sensationalism_category": "Objective & Factual",
+      "detected_triggers": [],
+      "extracted_claims": [
+        {
+          "id": "claim-1",
+          "text": "Drinking coffee every day prevents all forms of cancer permanently.",
+          "status": "Contradicted",
+          "confidence": 92.14999999999999,
+          "subject": "Core Statement",
+          "predicate": "Analyzed text",
+          "reasoning": "Contradicted by verified authoritative archives."
+        }
+      ],
+      "named_entities": [
+        {
+          "entity": "Drinking",
+          "type": "Entity"
+        }
+      ],
+      "supporting_evidence": [],
+      "contradicting_evidence": [
+        {
+          "id": "ev-contr-1",
+          "title": "Fact Check: COVID-19 vaccines do not contain microchips or tracking devices",
+          "source_name": "Reuters Fact Check",
+          "source_url": "https://www.reuters.com/article/factcheck-coronavirus-vaccine-microchips-idUSL1N2M10IE",
+          "publication_date": "2021-05-18",
+          "snippet": "Claims that COVID-19 vaccines contain tracking microchips or graphene oxide designed to monitor recipients are completely baseless. The vaccine ingredients are publicly documented and verified by global health regulators.",
+          "classification": "Contradicting",
+          "credibility_score": 96.0,
+          "fact_check_badge": "Fact Check Organization"
+        },
+        {
+          "id": "ev-contr-2",
+          "title": "CDC Official Safety Briefing: Vaccine Components and Ingredient Verification",
+          "source_name": "Centers for Disease Control and Prevention (CDC)",
+          "source_url": "https://www.cdc.gov/coronavirus/2019-ncov/vaccines/safety.html",
+          "publication_date": "2022-03-10",
+          "snippet": "COVID-19 vaccines are manufactured under strict FDA and international cGMP regulations. None contain electronic trackers, transmitters, or synthetic metals.",
+          "classification": "Contradicting",
+          "credibility_score": 98.0,
+          "fact_check_badge": "Official Government Health Authority"
+        }
+      ],
+      "decision_explanation": "The core claims are refuted by reputable fact-checking bodies and established authorities. Contradicting evidence indicates significant inaccuracies or fabricated premises without verifiable corroboration.",
+      "limitations": [
+        "Linguistic sentiment analysis assesses rhetoric and tone, not absolute ground truth.",
+        "Evidence matching relies on indexed digital repositories; obscure local events may require manual ground reporting.",
+        "Low confidence indicates evidentiary sparsity rather than definitive deceit."
+      ],
+      "created_at": "2026-11-17 06:40:26 UTC",
+      "pdf_url": "/reports/VER-TXT-642B6314.pdf",
+      "_id": "verifications_3_1794877826.091224"
+    },
+    {
+      "verification_id": "VER-TXT-6935F717",
+      "user_id": "guest",
+      "submission_type": "text",
+      "title": "string...",
+      "original_content": "string",
+      "source_url": "string",
+      "status": "Supported",
+      "confidence_score": 70.0,
+      "sentiment": "Neutral / Analytical",
+      "objectivity_score": 90.0,
+      "sensationalism_index": 0.0,
+      "sensationalism_category": "Objective & Factual",
+      "detected_triggers": [],
+      "extracted_claims": [
+        {
+          "id": "claim-1",
+          "text": "string",
+          "status": "Supported",
+          "confidence": 70.0,
+          "subject": "Core Statement",
+          "predicate": "Analyzed text",
+          "reasoning": "Corroborated by independent news/scientific sources."
+        }
+      ],
+      "named_entities": [],
+      "supporting_evidence": [
+        {
+          "id": "ev-ref-1",
+          "title": "Verification Query Reference: string",
+          "source_name": "Global Fact Check Database Index",
+          "source_url": "https://www.google.com/search?q=string+fact+check",
+          "publication_date": null,
+          "snippet": "No direct automated debunking or endorsement pre-indexed for the exact query phrase. Independent manual corroboration across primary sources is recommended.",
+          "classification": "Supporting",
+          "credibility_score": 75.0,
+          "fact_check_badge": "Verification Guide"
+        }
+      ],
+      "contradicting_evidence": [],
+      "decision_explanation": "The claims align with documented reporting and established institutional sources. Cross-referencing confirmed the primary factual assertions.",
+      "limitations": [
+        "Linguistic sentiment analysis assesses rhetoric and tone, not absolute ground truth.",
+        "Evidence matching relies on indexed digital repositories; obscure local events may require manual ground reporting.",
+        "Low confidence indicates evidentiary sparsity rather than definitive deceit."
+      ],
+      "created_at": "2026-11-22 10:04:10 UTC",
+      "pdf_url": "/reports/VER-TXT-6935F717.pdf",
+      "_id": "verifications_4_1795322050.620826"
+    },
+    {
+      "verification_id": "VER-TXT-F93FEF4B",
+      "user_id": "guest",
+      "submission_type": "text",
+      "title": "The Eiffel Tower is located in Berlin, Germany....",
+      "original_content": "The Eiffel Tower is located in Berlin, Germany.",
+      "source_url": "",
+      "status": "Mixed Evidence",
+      "confidence_score": 68.0,
+      "sentiment": "Neutral / Analytical",
+      "objectivity_score": 90.0,
+      "sensationalism_index": 0.0,
+      "sensationalism_category": "Objective & Factual",
+      "detected_triggers": [],
+      "extracted_claims": [
+        {
+          "id": "claim-1",
+          "text": "The Eiffel Tower is located in Berlin, Germany.",
+          "status": "Mixed Evidence",
+          "confidence": 68.0,
+          "subject": "The Eiffel Tower is",
+          "predicate": "located in Berlin, Germany.",
+          "reasoning": "Partial alignment with conflicting context detected."
+        }
+      ],
+      "named_entities": [
+        {
+          "entity": "The Eiffel Tower",
+          "type": "Entity"
+        },
+        {
+          "entity": "Berlin",
+          "type": "Entity"
+        },
+        {
+          "entity": "Germany",
+          "type": "Entity"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "id": "ev-supp-1",
+          "title": "Global Surface Temperature Trends and Satellite Altimetry Data",
+          "source_name": "NASA Earth Observatory",
+          "source_url": "https://earthobservatory.nasa.gov/world-of-change/decadaltemp.php",
+          "publication_date": "2024-01-12",
+          "snippet": "Earth's average global surface temperature in 2023 was the warmest on record since modern recordkeeping began in 1880, driven by greenhouse gas concentration increases.",
+          "classification": "Supporting",
+          "credibility_score": 98.0,
+          "fact_check_badge": "Satellite & Observational Data"
+        },
+        {
+          "id": "ev-supp-2",
+          "title": "Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report",
+          "source_name": "IPCC / World Meteorological Organization",
+          "source_url": "https://www.ipcc.ch/report/ar6/wg1/",
+          "publication_date": "2023-03-20",
+          "snippet": "Scientific evidence unequivocally establishes that human activities, primarily through greenhouse gas emissions, have warmed the atmosphere, ocean, and land.",
+          "classification": "Supporting",
+          "credibility_score": 99.0,
+          "fact_check_badge": "Global Scientific Consensus"
+        },
+        {
+          "id": "ev-supp-3",
+          "title": "Frontier AI Models and Capability Evaluations",
+          "source_name": "ACM Computing Surveys",
+          "source_url": "https://dl.acm.org/journal/csur",
+          "publication_date": "2024-02-15",
+          "snippet": "Large language and diffusion models demonstrate rapid advances in pattern recognition, synthetic media generation, and text reasoning, necessitating verifiable provenance standards.",
+          "classification": "Supporting",
+          "credibility_score": 94.0,
+          "fact_check_badge": "Peer-Reviewed Research"
+        }
+      ],
+      "contradicting_evidence": [
+        {
+          "id": "ev-contr-1",
+          "title": "Fact Check: COVID-19 vaccines do not contain microchips or tracking devices",
+          "source_name": "Reuters Fact Check",
+          "source_url": "https://www.reuters.com/article/factcheck-coronavirus-vaccine-microchips-idUSL1N2M10IE",
+          "publication_date": "2021-05-18",
+          "snippet": "Claims that COVID-19 vaccines contain tracking microchips or graphene oxide designed to monitor recipients are completely baseless. The vaccine ingredients are publicly documented and verified by global health regulators.",
+          "classification": "Contradicting",
+          "credibility_score": 96.0,
+          "fact_check_badge": "Fact Check Organization"
+        },
+        {
+          "id": "ev-contr-2",
+          "title": "CDC Official Safety Briefing: Vaccine Components and Ingredient Verification",
+          "source_name": "Centers for Disease Control and Prevention (CDC)",
+          "source_url": "https://www.cdc.gov/coronavirus/2019-ncov/vaccines/safety.html",
+          "publication_date": "2022-03-10",
+          "snippet": "COVID-19 vaccines are manufactured under strict FDA and international cGMP regulations. None contain electronic trackers, transmitters, or synthetic metals.",
+          "classification": "Contradicting",
+          "credibility_score": 98.0,
+          "fact_check_badge": "Official Government Health Authority"
+        },
+        {
+          "id": "ev-contr-3",
+          "title": "Apollo Moon Landings: Telemetry, Lunar Samples, and Retroreflector Verification",
+          "source_name": "NASA Lunar Planetary Science",
+          "source_url": "https://www.nasa.gov/mission_pages/apollo/missions/index.html",
+          "publication_date": "2019-07-20",
+          "snippet": "Six Apollo missions landed twelve astronauts on the Moon between 1969 and 1972, returning 382 kg of verified lunar rock samples and placing laser ranging retroreflectors that are actively pinged by observatories worldwide.",
+          "classification": "Contradicting",
+          "credibility_score": 99.0,
+          "fact_check_badge": "Space Agency Research Archive"
+        },
+        {
+          "id": "ev-contr-4",
+          "title": "Why the Moon Landing Could Not Have Been Faked with 1969 Technology",
+          "source_name": "Nature Astronomy",
+          "source_url": "https://www.nature.com/articles/d41586-019-02143-8",
+          "publication_date": "2019-07-16",
+          "snippet": "Optical and cinematic analysis confirms that the lighting, unscattered shadow geometries, and zero-atmosphere dust trajectories could not have been simulated using film equipment available in 1969.",
+          "classification": "Contradicting",
+          "credibility_score": 98.0,
+          "fact_check_badge": "Peer-Reviewed Scientific Journal"
+        },
+        {
+          "id": "ev-contr-5",
+          "title": "Analysis of Claims Regarding Artificial General Intelligence Sentience",
+          "source_name": "Stanford HAI (Human-Centered AI)",
+          "source_url": "https://hai.stanford.edu/news/evaluating-claims-of-ai-consciousness",
+          "publication_date": "2023-11-04",
+          "snippet": "Contemporary deep neural networks operate via statistical token and latent feature prediction; rigorous empirical evaluations show no indicators of subjective sentience or self-directed intent.",
+          "classification": "Contradicting",
+          "credibility_score": 95.0,
+          "fact_check_badge": "Academic Research Institute"
+        }
+      ],
+      "decision_explanation": "Evidence is divided: certain elements are grounded in factual records while others contain unsupported interpretations, exaggerations, or disputed assertions.",
+      "limitations": [
+        "Linguistic sentiment analysis assesses rhetoric and tone, not absolute ground truth.",
+        "Evidence matching relies on indexed digital repositories; obscure local events may require manual ground reporting.",
+        "Low confidence indicates evidentiary sparsity rather than definitive deceit."
+      ],
+      "created_at": "2026-11-22 10:06:14 UTC",
+      "pdf_url": "/reports/VER-TXT-F93FEF4B.pdf",
+      "_id": "verifications_5_1795322174.776677"
+    }
+  ],
+  "reports": [
+    {
+      "report_id": "VER-TXT-642B6314",
+      "verification_id": "VER-TXT-642B6314",
+      "user_id": "usr_2de9bcf3a2e7",
+      "pdf_url": "/reports/VER-TXT-642B6314.pdf",
+      "created_at": "2026-11-17 06:40:26 UTC",
+      "_id": "reports_1_1794877826.092322"
+    },
+    {
+      "report_id": "VER-TXT-6935F717",
+      "verification_id": "VER-TXT-6935F717",
+      "user_id": "guest",
+      "pdf_url": "/reports/VER-TXT-6935F717.pdf",
+      "created_at": "2026-11-22 10:04:10 UTC",
+      "_id": "reports_2_1795322050.626046"
+    },
+    {
+      "report_id": "VER-TXT-F93FEF4B",
+      "verification_id": "VER-TXT-F93FEF4B",
+      "user_id": "guest",
+      "pdf_url": "/reports/VER-TXT-F93FEF4B.pdf",
+      "created_at": "2026-11-22 10:06:14 UTC",
+      "_id": "reports_3_1795322174.779687"
+    }
+  ],
+  "evidence": [],
+  "media": []
+}
