@@ -105,59 +105,6 @@ VeritasAI adopts a decoupled client-server architecture engineered for speed, mo
 
 ---
 
-## 📸 Application Screenshots
-
-<div align="center">
-
-### Modern Cyber-Forensics Hub & Landing Page
-![VeritasAI Homepage](docs/screenshots/01_homepage.png)
-*Figure 1: VeritasAI interactive verification hub with glassmorphism design and dark cyber theme.*
-
----
-
-### Interactive Security Analytics Dashboard
-![Forensic Analytics Dashboard](docs/screenshots/02_dashboard.png)
-*Figure 2: Real-time verification KPIs, distribution charts (Recharts), and modality breakdowns.*
-
----
-
-### NLP Text Verification & Propositional Claim Analysis
-![Text Verification Interface](docs/screenshots/03_text_verification.png)
-*Figure 3: Article ingestion, clickbait scoring, sentiment breakdown, and extracted claims table.*
-
----
-
-### Image Forensics & Error Level Analysis (ELA) Heatmap
-![Image Forensics Viewer](docs/screenshots/04_image_verification.png)
-*Figure 4: Side-by-side original image vs. enhanced ELA compression difference heatmap and EXIF metadata audit.*
-
----
-
-### Video Temporal Deepfake Inspector
-![Video Forensics Interface](docs/screenshots/05_video_verification.png)
-*Figure 5: Keyframe filmstrip inspector with Haar face detection, boundary gradients, and temporal timeline.*
-
----
-
-### Curated Evidence Explorer
-![Evidence Explorer](docs/screenshots/06_evidence_explorer.png)
-*Figure 6: Multi-repository evidence explorer with domain credibility scores and verified source citations.*
-
----
-
-### Verification Dossier Gallery & PDF Export
-![Verification Dossiers](docs/screenshots/08_reports_dossier.png)
-*Figure 7: Report archive with one-click tamper-evident PDF dossier export.*
-
----
-
-### FastAPI Interactive OpenAPI Documentation (Swagger UI)
-![FastAPI Swagger UI](docs/screenshots/10_fastapi_swagger_docs.png)
-*Figure 8: Fully documented REST endpoints accessible at `/docs`.*
-
-</div>
-
----
 
 ## 📂 Repository Structure
 
